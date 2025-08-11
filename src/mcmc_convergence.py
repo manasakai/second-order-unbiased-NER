@@ -4,6 +4,7 @@
 
 # Import libraries
 import numpy as np
+import logging
 import plotly.graph_objects as go
 
 # ====================================================================
@@ -113,7 +114,7 @@ def ESS(x):
 # # Show  the figure
 # fig.show()
 
-# print(first_negative_acvf(x))
-# print('IF', IF(x))
-# print('ESS', ESS(x))
+# logging.info(first_negative_acvf(x))
+# logging.info('IF', IF(x))
+# logging.info('ESS', ESS(x))
 # ACFplot(x, 99)

@@ -1,0 +1,17 @@
+chardet==5.2.0
+cssselect2==0.8.0
+dill==0.4.0
+kaleido==0.2.1
+logging==0.4.9.6
+lxml==5.4.0
+multiprocess==0.70.18
+narwhals==1.41.0
+numpy==2.1.0
+packaging==25.0
+pillow==11.2.1
+plotly==6.1.2
+reportlab==4.4.1
+scipy==1.15.3
+svglib==1.5.1
+tinycss2==1.4.0
+webencodings==0.5.1
